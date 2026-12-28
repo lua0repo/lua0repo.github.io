@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lua0repo.github.io/lua-cybersecurity-prof.github.io/sitemap.xml
+Sitemap: https://lua0repo.github.io/sitemap.xml
