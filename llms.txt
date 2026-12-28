@@ -1,0 +1,41 @@
+# Luther A.
+
+> Luther A. works in security operations, incident response, vulnerability management, compliance and IT service delivery in the Philippines. See skills, certifications and playbooks.
+
+## Skills
+
+- Security Operations & SIEM
+- Incident Response & Threat Hunting
+- Endpoint & Network Security
+- Vulnerability Management
+- Compliance & Governance
+- Identity & Access Management
+- IT Consulting & Service Delivery
+- Automation, Data & AI
+
+## Tools and frameworks
+
+Splunk, Microsoft Sentinel, ArcSight, MITRE ATT&CK, SIEM + EDR triage, Root cause analysis, CrowdStrike, Trend Micro, Trellix, Palo Alto, Fortinet, Check Point, Zscaler, Cato, Qualys VMDR, ISO 27001, NIST CSF, PCI DSS, HIPAA, GDPR, Okta, MFA, SSO, Access reviews, SLA / KPI design, Python, REST, JSON, XML, SOAP, ODBC, LLM prompting
+
+## Certifications
+
+- CCNP, Cisco
+- CCNA, Cisco
+- Sourcefire Certified Professional, Cisco
+- ITIL v4, PeopleCert, May 2024
+- Cato Certified Associate, Cato Networks, Oct 2025
+- Network Security Associate, Fortinet, Nov 2022
+
+## Vendor training
+
+- Qualys: VMDR, Risk Remediation, Asset Management, Policy Compliance
+- Trend Micro: Security Assessment Using Vision One, Cloud One Container Security Technical Essentials, Ransomware Fundamentals
+- Trellix: Virtual Intrusion Prevention System for Azure
+- Other: Digital Forensics Essentials, EC-Council; Responsible Red Teaming, The Taggart Institute; SolarWinds Certified Professional; Cyber Essentials, FedVTE
+
+## Links
+
+- [Portfolio](https://lua0repo.github.io/)
+- [Resume](https://lua0repo.github.io/docs/resume.html)
+- [Security playbooks](https://github.com/lua0repo/Multiple-enterprise-security-platform)
+- [LinkedIn](https://www.linkedin.com/in/lua-cybersecurity-prof/)
